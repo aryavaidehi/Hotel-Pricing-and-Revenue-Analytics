@@ -1,0 +1,33 @@
+Variable,Type,Business relevance,Role
+hotel,object,Hotel type,Categorical predictor/control
+is_canceled,int64,Cancellation indicator,EDA only / excluded
+lead_time,int64,Days before arrival,Numeric predictor
+arrival_date_year,int64,Arrival year,Categorical predictor/control
+arrival_date_month,object,Seasonality,Categorical predictor/control
+arrival_date_week_number,int64,Arrival week,EDA only / excluded
+arrival_date_day_of_month,int64,Arrival day,EDA only / excluded
+stays_in_weekend_nights,int64,Weekend nights,Numeric predictor
+stays_in_week_nights,int64,Weekday nights,Numeric predictor
+adults,int64,Adult guests,Numeric predictor
+children,float64,Child guests,Numeric predictor
+babies,int64,Infants,Numeric predictor
+meal,object,Meal plan,Categorical predictor/control
+country,object,Country of origin,EDA only / excluded
+market_segment,object,Market segment,Categorical predictor/control
+distribution_channel,object,Booking channel,Categorical predictor/control
+is_repeated_guest,int64,Repeat guest flag,Categorical predictor/control
+previous_cancellations,int64,Past cancellations,Numeric predictor
+previous_bookings_not_canceled,int64,Past completed/noncancelled bookings,Numeric predictor
+reserved_room_type,object,Reserved room grade,Categorical predictor/control
+assigned_room_type,object,Assigned room grade,EDA only / excluded
+booking_changes,int64,Booking changes,EDA only / excluded
+deposit_type,object,Deposit policy,Categorical predictor/control
+agent,float64,Agent ID,EDA only / excluded
+company,float64,Company ID,EDA only / excluded
+days_in_waiting_list,int64,Waiting days,EDA only / excluded
+customer_type,object,Customer classification,Categorical predictor/control
+adr,float64,Average daily rate (EUR),Outcome
+required_car_parking_spaces,int64,Parking requests,EDA only / excluded
+total_of_special_requests,int64,Special requests,EDA only / excluded
+reservation_status,object,Final status,EDA only / excluded
+reservation_status_date,object,Status date,EDA only / excluded
